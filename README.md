@@ -1,13 +1,15 @@
-# Breast Cancer Cell Detection
+# **Breast Cell Cancer Classifier**
 
-A machine learning project that detects whether breast cell samples are **benign** or **malignant** using **Logistic Regression**, achieving **96% accuracy**.  
-Includes an **interactive Streamlit web app** for real-time prediction.
+An interactive machine learning app built with **Streamlit**, using **Logistic Regression** to classify breast cell samples as **Benign** or **Malignant**.  
+Trained on the **Breast Cancer Wisconsin (Diagnostic) Dataset** and achieves high prediction accuracy(96%).
 
-## Features
-- Logistic Regression model with 96% accuracy
-- User-friendly Streamlit interface
-- Predicts cancer status based on input features
+## **Key Features**
+- Real-time prediction with interactive sliders for cell nucleus measurements
+- Probability scores for both classes
+- Radar chart visualization of feature inputs
+- Professional dark UI for clear medical interpretation
 
-## Run Locally
+## **How to Run**
+```bash
 pip install -r requirements.txt
 streamlit run app.py

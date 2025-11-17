@@ -153,7 +153,7 @@ def add_predictions(input_data):
     st.write("Probability of being malicious: {:.3f}".format(float(prediction)))
     st.write("Probability of being benign: {:.3f}".format(float(1 - prediction)))
      
-  st.write("This app should not be used as a substitute for a professional diagnosis.")
+  st.write("This app should not be used as a substitute for a professional dianosis.")
 
 
 
